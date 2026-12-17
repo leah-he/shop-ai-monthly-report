@@ -1,0 +1,29 @@
+product_type,category,note
+Top,上衣,
+Shirts,上衣,
+Blouse,上衣,
+crop top,上衣,
+TANK,上衣,
+Bodysuit,上衣,
+Tunic,上衣,
+Dress,裙装,
+Skirt,裙装,
+mini,裙装,长度词，分不清是连衣裙还是半身裙，所以连衣裙和半身裙合成一类
+midi,裙装,同上
+maxi,裙装,同上
+Trousers,裤装,
+Tousers,裤装,拼写错误
+Pants,裤装,
+Shorts,裤装,
+Jacket,外套,
+Blazer,外套,
+Bomber,外套,
+Sweater,针织卫衣,
+Pullover,针织卫衣,
+Cardigan,针织卫衣,
+Hooide,针织卫衣,拼写错误
+hoodie,针织卫衣,
+Jumpsuit,连体衣,
+romper,连体衣,
+Gift Card,其他,
+Accessory,其他,

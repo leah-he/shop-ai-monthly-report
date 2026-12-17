@@ -1,0 +1,13 @@
+﻿# 隐私：客户级数据，绝不上传
+local_only/
+*.csv
+!category_map.csv
+!versions/**/category_map.csv
+
+# 密钥和本机配置
+.env
+*.env
+*.key
+
+__pycache__/
+.ipynb_checkpoints/

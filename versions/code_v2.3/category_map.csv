@@ -1,0 +1,29 @@
+product_type,category,subtype,length,note
+Top,上衣,Top,,
+Shirts,上衣,Shirts,,
+Blouse,上衣,Blouse,,
+crop top,上衣,Crop top,,
+TANK,上衣,Tank,,
+Bodysuit,上衣,Bodysuit,,
+Tunic,上衣,Tunic,,
+Dress,裙装,Dress,,
+Skirt,裙装,Skirt,,
+mini,裙装,裙（未注明连衣或半身）,mini,长度词，分不清是连衣裙还是半身裙，所以连衣裙和半身裙合成一类
+midi,裙装,裙（未注明连衣或半身）,midi,同上
+maxi,裙装,裙（未注明连衣或半身）,maxi,同上
+Trousers,裤装,Trousers,,
+Tousers,裤装,Trousers,,拼写错误
+Pants,裤装,Pants,,
+Shorts,裤装,Shorts,,
+Jacket,外套,Jacket,,
+Blazer,外套,Blazer,,
+Bomber,外套,Bomber,,
+Sweater,针织卫衣,Sweater,,
+Pullover,针织卫衣,Pullover,,
+Cardigan,针织卫衣,Cardigan,,
+Hooide,针织卫衣,Hoodie,,拼写错误
+hoodie,针织卫衣,Hoodie,,
+Jumpsuit,连体衣,Jumpsuit,,
+romper,连体衣,Romper,,
+Gift Card,其他,Gift Card,,
+Accessory,其他,Accessory,,
