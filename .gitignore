@@ -11,3 +11,6 @@ local_only/
 
 __pycache__/
 .ipynb_checkpoints/
+
+# presentation 稿只留本机，不上传
+presentation*.md
