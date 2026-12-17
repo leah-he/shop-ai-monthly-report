@@ -52,7 +52,7 @@
 
 ## 怎么运行
 
-需要 Python 3 和 pandas。模型通过 Hermes 调用 Ollama 云端的 DeepSeek（可切换成 Ollama 本地模型）。只把汇总数字发给模型，原始订单和客户信息不出电脑。
+需要 Python 3 和 pandas。模型：按王老师的建议，全部用云端模型（通过 Hermes 调用 Ollama 云端的 DeepSeek）。
 
 ```powershell
 python calc_v2.py 2017-10      # 算 2017 年 10 月的指标
@@ -114,6 +114,5 @@ python check_v2.py             # 自动核对
 **还差什么、下一步。**
 - 做成 agent：先加 trace，把解读交回给模型，再把计算拆成工具
 - 检查核对程序本身，并用 GPT 交叉检查报告
-- 如果要求数据完全不出电脑，再试 Ollama 本地模型，和 DeepSeek 用同一套核对比较
 - 用更多月份跑一遍，看结论和提醒是否稳定
 - 数据里没有成本、广告和退货原因，算不出利润和获客成本，这些要靠老板补充
